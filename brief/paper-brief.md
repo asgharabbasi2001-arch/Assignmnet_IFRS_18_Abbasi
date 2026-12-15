@@ -11,7 +11,8 @@ and investor briefings.
 Done when: (a) every topic in the Format section is covered, (b) every
 statement about IFRS 18, IAS 7, SECP or ICAP has a citation with a paragraph or
 page, (c) the restated profit or loss adds up to the original profit before
-taxation of Rs 1,510 million, and (d) the paper is 2,000 to 3,000 words.
+taxation of Rs 1,510 million, and (d) the paper is 2,000 to 3,000 words, excluding tables, appendices
+and the reference list.
 
 2. CONTEXT
 Reader: the CFO of Saher Distributors Limited, a fictional company listed on the
@@ -42,7 +43,9 @@ you in my assignment brief (I will paste them below).
 
 3. FORMAT
 File: paper/ifrs18-paper.md (Markdown), in my connected repository folder.
-Length: about 2,000 to 3,000 words.
+Length: about 2,000 to 3,000 words, excluding tables, appendices and the
+reference list. Detailed tables (such as the IFRS 18 para C3 line-by-line
+reconciliation) may go in an appendix.
 Cover, in any sensible structure: (a) why the IASB issued IFRS 18, when it
 applies, how transition works, and its status in Pakistan; (b) when it first
 applies to Saher given the 30 June year end, and which year is restated as the
@@ -83,7 +86,8 @@ PASS-OR-FAIL CHECKS
    correctly for a 30 June year end, with the reasoning shown.
 5. EBITDA, the covenant (EBITDA at least 4 times finance costs) and the
    investor measures are each addressed with figures.
-6. The paper is 2,000 to 3,000 words and has a reference list and a
+6. The paper is 2,000 to 3,000 words, excluding tables, appendices and the
+   reference list, and has a reference list and a
    "Could not verify" section.
 7. No figures are used other than those I supplied or labelled illustrative.
 
