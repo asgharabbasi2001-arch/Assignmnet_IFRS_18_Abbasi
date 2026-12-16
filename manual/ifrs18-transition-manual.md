@@ -21,7 +21,7 @@ This manual turns the paper's analysis into tasks. Work through Parts 1 to 8 in 
 - **Tax team and tax adviser:** confirm the tax treatment of WPPF/WWF and the tax effects in the MPM note.
 - **CFO and investor relations:** take the decisions flagged in Part 2 and brief investors.
 
-When a step says "stop and ask", the question goes to financial reporting first. Financial reporting escalates it to the CFO if it changes a figure, a term or an assumption shared with the paper.
+Questions go to financial reporting first, which escalates to the CFO anything that changes a figure, term or assumption shared with the paper.
 
 ## Part 1. The key facts
 
@@ -37,6 +37,17 @@ When a step says "stop and ask", the question goes to financial reporting first.
 
 **Why FY2028 and not FY2027.** IFRS 18 applies to periods that *begin* on or after 1 January 2027 (IFRS 18 para C1). FY2027 began on 1 July 2026, before that date, so it is still reported under IAS 1. FY2028 begins on 1 July 2027, so it is the first year under IFRS 18. Because IFRS 18 is applied retrospectively, FY2027 is restated as the comparative (IFRS 18 para C2).
 
+**Before IFRS 18 applies: disclose it in the FY2027 annual statements.**
+
+> **Owner:** Financial reporting. **Input:** this manual and the paper. **Output:** an IAS 8 note in the FY2027 annual statements.
+
+The FY2027 statements are still prepared under IAS 1, but IFRS 18 has been issued and is not yet effective for Saher. IAS 8 therefore requires Saher to disclose that fact. It must also give known or reasonably estimable information about the likely effect (IAS 8 para 30). The note should cover the following (IAS 8 para 31):
+1. the title, IFRS 18 *Presentation and Disclosure in Financial Statements*;
+2. the nature of the change: new categories and subtotals, MPM disclosures and the IAS 7 changes (Parts 3–6);
+3. the date by which it must be applied: the year beginning 1 July 2027 (IFRS 18 para C1);
+4. the date Saher plans to apply it, which is the same date unless the CFO chooses early application;
+5. the expected impact, for example the fall in operating profit from 1,845 to 1,665 shown in Part 3, or a statement that the impact is not yet reasonably estimable.
+
 **Early application.** IFRS 18 permits early application (IFRS 18 para C1). The S.R.O. does not mention it (SECP S.R.O. 2444(I)/2025, p. 1). This manual assumes no early application. The CFO is to decide this by March 2027.
 
 ## Part 2. Transition timetable
@@ -48,7 +59,7 @@ The owners and dates below are the paper's recommendations. The paper labels the
 | Now | Split "Other income" and "Other expenses" into a separate ledger account for each component | Financial controller | New ledger accounts (Part 3, Step 3.4) | IFRS 18 paras 41–42 |
 | Now | Start capturing FY2027 transactions in IFRS 18 categories | Financial controller | Tagged FY2027 ledger | IFRS 18 paras 47, C2 |
 | March 2027 | Check the loan agreement's EBITDA definition and agree the testing basis with the bank | Treasury | Bank's written agreement (A12) | Paper Section 6.1 |
-| March 2027 | Confirm assumptions A4, A5, A8 and A13 with the auditors, and A5 with the tax adviser | CFO | Signed-off assumptions | Part 10 |
+| March 2027 | Confirm assumptions A4, A5, A8 and A13 with the auditors. Obtain the tax adviser's written conclusion on WPPF and on WWF separately (A5) | CFO | Signed-off assumptions; two written tax conclusions | Part 10 |
 | March 2027 | Decide on early application | CFO | Board decision | IFRS 18 para C1 |
 | June 2027 | Tag depreciation, amortisation, employee benefits and write-downs by function line | Financial controller | Para 83 analysis (Part 4, Step 4.1) | IFRS 18 paras 82–83 |
 | June 2027 | Draft the MPM note for Adjusted profit after tax and agree the tax method with the auditors | Financial reporting | Draft MPM note (Part 4, Step 4.2) | IFRS 18 para 123 |
@@ -56,12 +67,17 @@ The owners and dates below are the paper's recommendations. The paper labels the
 | 30 June 2027 | FY2027 closes: this is the comparative year | Financial reporting | Final FY2027 figures, restated (Part 3) | IFRS 18 paras C2–C3 |
 | Before the September 2027 quarter | Report OPDAI under its own label, not "EBITDA", and brief investors | CFO, investor relations | Investor briefing (Part 7) | IFRS 18 paras 43, 118(b) |
 | 1 July 2027 | FY2028, the first IFRS 18 year, begins | All | IFRS 18 applies | IFRS 18 para C1 |
+| After 30 June 2027 | FY2027 annual statements (IAS 1), with the IAS 8 note on IFRS 18 | Financial reporting | IAS 8 note (Part 1) | IAS 8 paras 30–31 |
 | Quarter ending 30 September 2027 | First IFRS 18 quarterly report | Financial reporting | Report with new headings, subtotals and reconciliations (Part 6) | IFRS 18 paras C4–C5 |
+| Half year to 31 December 2027 | Second FY2028 quarterly report | Financial reporting | Report with quarter's MPMs and reconciliations (Part 6) | IFRS 18 para C5; IAS 34 para 16A(m) |
+| Nine months to 31 March 2028 | Third FY2028 quarterly report | Financial reporting | Report with quarter's MPMs and reconciliations (Part 6) | IFRS 18 para C5; IAS 34 para 16A(m) |
 | Year ending 30 June 2028 | First IFRS 18 annual financial statements | Financial reporting | Annual report with restated FY2027 | IFRS 18 paras C1–C3 |
 
 ## Part 3. Classify and restate the comparative year
 
 ### Step 3.1 Learn the five categories
+
+> **Owner:** All finance team members. **Input:** this manual and IFRS 18 paras 47–68. **Output:** a team that can classify any item.
 
 Every item of income and expense goes into one of five categories (IFRS 18 para 47):
 
@@ -77,6 +93,8 @@ Companies whose main business is investing or lending follow different rules (IF
 
 ### Step 3.2 Classify a new or unusual item
 
+> **Owner:** Financial controller. **Input:** an item not in the Step 3.3 table. **Output:** its category, paragraph and reason, recorded in the ledger account description.
+
 When the ledger shows an item that is not in the mapping table in Step 3.3, answer these questions in order. Stop at the first "yes".
 
 1. **Is it tax expense or income under IAS 12?** If yes, it goes to income taxes (IFRS 18 para 67). Other taxes and levies do not, so check A5 before treating any levy as an income tax.
@@ -87,9 +105,11 @@ When the ledger shows an item that is not in the mapping table in Step 3.3, answ
 
 For a foreign exchange difference, first find the item that caused it, then use that item's category (IFRS 18 paras B65–B67).
 
-Record the answer, the paragraph and the reason in the ledger account's description. The auditors will ask for this trail.
+Record the answer, paragraph and reason in the account description, for the auditors.
 
 ### Step 3.3 Map every line item
+
+> **Owner:** Financial controller. **Input:** the FY2027 trial balance. **Output:** every account tagged with its IFRS 18 category.
 
 Use this table for every ledger account. If an account does not fit a row, stop and ask financial reporting.
 
@@ -114,6 +134,8 @@ Use this table for every ledger account. If an account does not fit a row, stop 
 
 ### Step 3.4 Split the combined lines
 
+> **Owner:** Financial controller. **Input:** the Other income, Other expenses and Finance costs accounts. **Output:** one ledger account per component.
+
 Three IAS 1 lines combine items from different categories or of different natures, so each must be split (IFRS 18 paras 41–42):
 
 1. **Other income (310)** becomes scrap sales (100), gain on disposal of vehicles (30), interest income (140) and dividend income (40).
@@ -123,6 +145,8 @@ Three IAS 1 lines combine items from different categories or of different nature
 Avoid the label "other". If a large "other" amount remains, the notes must say what is in it (IFRS 18 paras 43, B25–B26). After these splits, Saher has no "other" lines.
 
 ### Step 3.5 Build the restated statement
+
+> **Owner:** Financial reporting. **Input:** the tagged trial balance from Step 3.3. **Output:** the restated statement of profit or loss.
 
 Present the required subtotals: operating profit, profit before financing and income taxes, and profit for the year (IFRS 18 para 69). Show the associate's profit as its own line (IFRS 18 para 75).
 
@@ -150,6 +174,8 @@ Present the required subtotals: operating profit, profit before financing and in
 
 ### Step 3.6 Check the restatement
 
+> **Owner:** Financial reporting. **Input:** the IAS 1 and restated statements. **Output:** the four checks, initialled.
+
 Tick each check before moving on:
 
 1. Profit before income taxes is 1,510, the same as the IAS 1 profit before taxation.
@@ -167,6 +193,8 @@ If any check fails, a line has been mapped to the wrong category or left out. Re
 - **Netting the exchange loss against other items.** Show it on its own line, so the operating category stays faithfully labelled (IFRS 18 paras 41–43).
 
 ### Step 3.7 Prepare the comparative reconciliation
+
+> **Owner:** Financial reporting. **Input:** the IAS 1 and restated statements. **Output:** the para C3 reconciliation.
 
 For the comparative year, IFRS 18 requires a reconciliation for each line item, from the amount presented under IAS 1 to the restated amount (IFRS 18 para C3). The quantitative disclosure normally required by IAS 8 para 28(f) is not needed (IFRS 18 para C2).
 
@@ -189,26 +217,37 @@ For the comparative year, IFRS 18 requires a reconciliation for each line item, 
 
 ### Step 4.1 Note on expenses by nature
 
+> **Owner:** Financial controller (tagging), financial reporting (note). **Input:** the ledger tagged by nature within each function line. **Output:** the para 82 descriptions and the para 83 note.
+
 Saher presents operating expenses by function (cost of sales, distribution, administration), which IFRS 18 still allows (IFRS 18 para 78). Two disclosures follow:
 
-1. **Describe each function line.** Write a short description of the kinds of expense in each line (IFRS 18 para 82). Start from the "What is inside it" column of Saher's statement: for example, distribution costs comprise the delivery fleet, sales staff and depreciation of vehicles.
+1. **Describe each function line.** Write a short description of the kinds of expense in each line (IFRS 18 para 82). Worked descriptions, taken from Saher's own analysis of each line:
+
+| Function line | Description for the note |
+|---|---|
+| Cost of sales | Purchases of goods for resale, freight-in, warehouse costs and inventory write-downs |
+| Distribution costs | Delivery fleet costs, sales staff costs and depreciation of delivery vehicles |
+| Administrative expenses | Head office staff costs, rent, IT costs and amortisation of software |
+
 2. **Prepare the single note.** One note must give the total of each of five expenses, and how much of each sits in each function line (IFRS 18 para 83).
 
-Template, with the totals Saher has supplied. The split by line still has to be compiled from the ledger tags set up in Part 2.
+**Outstanding implementation task.** The table below is a template, not a completed note. The totals were supplied, but the split by function line was not, so it must be compiled from the ledger tags set up in Part 2 before the note can be issued. Until then, the note is incomplete and must not be published.
 
 | Expense (Rs million) | Total | Cost of sales | Distribution | Administrative |
 |---|---|---|---|---|
-| Depreciation | 280 | to compile | to compile | to compile |
-| Amortisation | 20 | to compile | to compile | to compile |
+| Depreciation | 280 | to compile | includes vehicle depreciation; amount to compile | to compile |
+| Amortisation | 20 | – (none described) | – (none described) | to confirm: only software amortisation is described, here |
 | Employee benefits | 1,150 | to compile | to compile | to compile |
 | Impairment losses (IAS 36) | none reported (A9) | – | – | – |
 | Inventory write-downs | 45 | 45 | – | – |
 
-The 45 sits in cost of sales, because Saher's statement shows the write-downs inside cost of sales.
+What is already known: the 45 of write-downs sits in cost of sales, and vehicle depreciation sits in distribution costs, because Saher's own analysis of each line says so. The only amortisation Saher describes is software amortisation in administrative expenses, so all 20 may sit there; the ledger must confirm it. Every other cell must come from the ledger.
 
 **Check:** each row's split must add up to its total.
 
 ### Step 4.2 Management-defined performance measures (MPM) note
+
+> **Owner:** Financial reporting, with the tax team. **Input:** the measures in Saher's investor briefings, and the restated statement. **Output:** the MPM note.
 
 **Step 4.2.1 List the candidates.** List every subtotal of income and expenses that Saher uses in public communications, such as investor briefings. Today these are EBITDA and Adjusted profit after tax.
 
@@ -256,9 +295,13 @@ Start from OPDAI, because OPDAI is the most directly comparable subtotal. It dif
 
 ### Step 4.3 Comparative reconciliation note
 
+> **Owner:** Financial reporting. **Input:** the Step 3.7 table. **Output:** the comparative reconciliation note.
+
 Present the Step 3.7 table as a note in the FY2028 annual financial statements (IFRS 18 para C3). In each FY2028 quarterly report, give the quarterly equivalent required by IFRS 18 para C5 (Part 6).
 
 ## Part 5. Change the cash flow statement
+
+> **Owner:** Financial reporting. **Input:** the restated statement and Saher's FY2027 cash flow data. **Output:** the restated cash flow statement.
 
 The IAS 7 amendments apply when IFRS 18 is applied (IAS 7 para 64).
 
@@ -274,6 +317,18 @@ Adjust operating profit for these items (IAS 7 para 20):
 2. **Non-cash items:** for example depreciation and amortisation (300) (IAS 7 para 20(b)).
 3. **Operating items whose cash flows are investing or financing:** for example the gain on disposal of vehicles (30), whose proceeds are investing cash flows (IAS 7 para 20(c)).
 4. **Operating cash flows whose income or expense is outside operating profit:** for example income tax paid (IAS 7 para 20(d)).
+
+**Worked operating section (FY2026 figures, Rs million):**
+
+| Line | Rs million | Basis |
+|---|---|---|
+| Operating profit | 1,665 | IAS 7 para 18(b) |
+| Add: depreciation and amortisation (280 + 20) | 300 | IAS 7 para 20(b) |
+| Less: gain on disposal of vehicles | (30) | IAS 7 para 20(c) |
+| **Subtotal before working capital and tax** | **1,935** | 1,665 + 300 − 30 |
+| Changes in inventories, receivables and payables | not supplied | IAS 7 para 20(a) |
+| Less: income tax paid | not supplied | IAS 7 para 20(d) |
+| **Net cash from operating activities** | to complete | |
 
 Items below operating profit drop out of the adjustments, because operating profit already excludes them: finance costs (410), the associate's profit (75) and interest and dividend income (180). That explains the gap between the two starting points: 1,665 − 1,510 = 155 = 410 − 75 − 180.
 
@@ -293,19 +348,28 @@ Investing cash flow rises by 175 (135 + 40), and financing cash flow falls by 39
 
 ### Step 5.4 Check the cash flow statement
 
-1. Operating, investing and financing cash flows still add up to the same total change in cash as before the reclassification.
+1. The three section changes net to zero: operating +220, investing +175 and financing −395 (220 + 175 − 395 = 0). The net change in cash must therefore equal the amount reported before the reclassification.
 2. Interest paid appears only in financing, and interest and dividends received only in investing.
 3. The Rs 220 million is the reclassification effect only. A full restated FY2027 cash flow statement needs the working-capital and tax figures, which were not supplied.
 
 ## Part 6. Quarterly reports under IAS 34
 
+> **Owner:** Financial reporting. **Input:** Saher's FY2027 quarterly reports. **Output:** FY2028 quarterly reports with restated comparatives.
+
 ### Step 6.1 What applies every quarter
 
-Most of IFRS 18 does not apply to condensed interim financial statements. Two parts do: the grouping rules (IFRS 18 paras 41–45) and the MPM rules (IFRS 18 paras 117–125) (IFRS 18 para 5). From the quarter ending 30 September 2027, every quarterly report needs the MPM note from Step 4.2.
+Most of IFRS 18 does not apply to condensed interim financial statements. Two parts do: the grouping rules (IFRS 18 paras 41–45) and the MPM rules (IFRS 18 paras 117–125) (IFRS 18 para 5). IAS 34 requires the MPM disclosures of IFRS 18 paras 121–125 in the notes to the interim statements, normally on a financial year-to-date basis (IAS 34 para 16A(m)).
+
+The interim MPM note is not simply the annual note repeated. MPMs are identified period by period:
+1. **Identify the quarter's MPMs.** Look at the public communications about that quarter, such as the quarterly investor briefing (IFRS 18 para B121). A subtotal used only for the quarter is an MPM only in the interim statements, and one used only for the year is an MPM only in the annual statements (IFRS 18 para B120).
+2. **Test each one** using Step 4.2.2, and use the right label (Step 4.2.3).
+3. **Disclose** each MPM with the elements in Step 4.2.4, on a year-to-date basis (IAS 34 para 16A(m)).
+
+From the quarter ending 30 September 2027, every quarterly report needs this note for the MPMs that apply to that quarter (IFRS 18 para 5; IAS 34 para 16A(m)).
 
 ### Step 6.2 Extra requirements in the first IFRS 18 year (FY2028)
 
-1. **Headings and subtotals.** Show each heading Saher expects to use in its annual statements, and the required subtotals, even though IAS 34 normally allows a condensed format. This lasts until the first IFRS 18 annual statements are issued (IFRS 18 para C4).
+1. **Headings and subtotals.** Show each heading Saher expects to use in its annual statements, and the required subtotals, even though IAS 34 para 10 ties condensed statements to the headings and subtotals of the most recent annual statements. This lasts until the first IFRS 18 annual statements are issued (IFRS 18 para C4).
 2. **Reconciliations.** For each line of profit or loss, reconcile IAS 1 to restated amounts for both the comparative quarter and the comparative year-to-date (IFRS 18 para C5).
 
 | FY2028 quarterly report | Comparative quarter to reconcile | Comparative year-to-date to reconcile |
@@ -314,11 +378,13 @@ Most of IFRS 18 does not apply to condensed interim financial statements. Two pa
 | Half year to 31 December 2027 | Quarter to 31 December 2026 | 1 July – 31 December 2026 |
 | Nine months to 31 March 2028 | Quarter to 31 March 2027 | 1 July 2026 – 31 March 2027 |
 
-Saher's FY2027 quarterly figures have not been supplied. Each comparative quarter must be restated using Part 3, starting with the quarter to 30 September 2026. Use the same mapping table and checks for each quarter. A quarterly restatement passes when its profit before income taxes and profit for the period match the amounts originally reported under IAS 1 for that quarter. The restated quarters must also be consistent with the restated FY2027 year.
+Each reconciliation uses the Step 3.7 format, with two pairs of amount columns: one pair for the comparative quarter and one for the comparative year to date. Saher's FY2027 quarterly figures have not been supplied. Each comparative quarter must be restated using Part 3, starting with the quarter to 30 September 2026. Use the same mapping table and checks for each quarter. A quarterly restatement passes when its profit before income taxes and profit for the period match the IAS 1 amounts, and the quarters agree with the restated year.
 
 ## Part 7. Loan covenant and investor briefings
 
 ### Step 7.1 Covenant
+
+> **Owner:** Treasury. **Input:** the loan agreement. **Output:** the bank's written agreement on the testing basis.
 
 The covenant requires EBITDA of at least 4 times finance costs. If the bank tests it on IFRS 18 figures (A12), the result is:
 
@@ -333,6 +399,8 @@ The covenant still passes, but headroom falls by 180 (36%). Treasury should agre
 
 ### Step 7.2 Investor briefings
 
+> **Owner:** CFO and investor relations. **Input:** OPDAI, the cash flow changes and the MPM note. **Output:** the investor briefing.
+
 1. Present OPDAI of 1,965 under its own label (Step 4.2.3), with a short explanation of why it differs from the old EBITDA of 2,145.
 2. Explain that operating cash flow rises by 220 because of the reclassification only (Part 5).
 3. Keep Adjusted profit after tax only if management is ready to give its MPM note every quarter (Part 6).
@@ -343,7 +411,7 @@ The covenant still passes, but headroom falls by 180 (36%). Treasury should agre
 |---|---|---|---|---|
 | 1 | Split "Other income" and "Other expenses" into separate ledger accounts | Financial controller | IFRS 18 paras 41–42 | ☐ |
 | 2 | Tag FY2027 ledger in IFRS 18 categories | Financial controller | IFRS 18 para 47 | ☐ |
-| 3 | Confirm A4, A5, A8, A13 with auditors; A5 with tax adviser | CFO | Part 10 | ☐ |
+| 3 | Confirm A4, A5, A8, A13 with auditors; obtain separate written tax conclusions on WPPF and WWF | CFO | Part 10 | ☐ |
 | 4 | Agree covenant testing basis with the bank | Treasury | A12 | ☐ |
 | 5 | Decide on early application | CFO | IFRS 18 para C1 | ☐ |
 | 6 | Tag expenses by nature within each function line | Financial controller | IFRS 18 para 83 | ☐ |
@@ -356,6 +424,8 @@ The covenant still passes, but headroom falls by 180 (36%). Treasury should agre
 | 13 | Rebuild the cash flow template | Financial reporting | IAS 7 paras 18(b), 20, 33A, 34A | ☐ |
 | 14 | Restate each FY2027 quarter for the FY2028 quarterly reports | Financial reporting | IFRS 18 paras C4–C5 | ☐ |
 | 15 | Brief investors on OPDAI and cash flow changes | CFO, investor relations | Part 7 | ☐ |
+| 16 | Include the IAS 8 note on IFRS 18 in the FY2027 annual statements | Financial reporting | IAS 8 paras 30–31 | ☐ |
+| 17 | Each quarter, identify that quarter's MPMs from its public communications | Financial reporting | IFRS 18 paras B120–B121 | ☐ |
 
 ## Part 9. Glossary
 
@@ -385,6 +455,9 @@ The covenant still passes, but headroom falls by 180 (36%). Treasury should agre
 | ICAP | Institute of Chartered Accountants of Pakistan |
 | WPPF / WWF | Workers' Profit Participation Fund / Workers' Welfare Fund (A5) |
 | ESMA | European Securities and Markets Authority |
+| Public communications | Communications outside the financial statements, such as investor briefings, used to identify MPMs for a period (IFRS 18 paras 117, B121) |
+| Year-to-date basis | From the start of the financial year to the end of the interim period, the normal basis for interim MPM disclosures (IAS 34 para 16A(m)) |
+| Outstanding implementation task | A step this manual cannot complete, because the figures it needs were not supplied |
 
 ## Part 10. Assumptions (the paper's A1–A13)
 
@@ -392,10 +465,10 @@ The covenant still passes, but headroom falls by 180 (36%). Treasury should agre
 - **A2:** Scrap sales arise from normal distribution operations, so they are operating income.
 - **A3:** The vehicles sold were used in operations (IFRS 18 para B48).
 - **A4:** The deposits and treasury bills are cash equivalents or investments earning an independent return; the income is investing either way (IFRS 18 para 53(b)–(c)).
-- **A5:** WPPF and WWF are classified as operating, not as IAS 12 income taxes (IFRS 18 para 67). The IFRS Interpretations Committee concluded that charges outside IAS 12 cannot go in the income taxes category and would generally be operating (IASB, 2026, p. 4). Whether either is an IAS 12 income tax is for the tax adviser to confirm. If all 70 were, operating profit would be 1,735 and OPDAI 2,035.
+- **A5:** WPPF and WWF are classified as operating, not as IAS 12 income taxes, until the tax adviser concludes otherwise in writing. **Existing requirement:** only tax expense under IAS 12 goes in the income taxes category (IFRS 18 para 67). **Status of guidance:** the IFRS Interpretations Committee concluded in March 2026 that other tax charges may not be presented in that category (IASB, 2026b, p. 3). The IASB has deferred its decision on that agenda decision (IASB, 2026b, p. 1). It has instead proposed amendments, which are not yet final requirements (IASB, 2026a, p. 4). The proposals exclude operations subject to income tax, as Saher's are (IASB, 2026a, p. 11). No Pakistani legal or ICAP guidance on the IAS 12 status of WPPF or WWF was found. Until the tax adviser's conclusion is received, treat every figure that depends on this classification as conditional. If all 70 were IAS 12 income taxes, operating profit would be 1,735 and OPDAI 2,035.
 - **A6:** The foreign supplier payable is a trade payable for goods, with no interest charged (IFRS 18 paras B65, B67).
 - **A7:** The running finance and the term loan only raise finance (IFRS 18 para B51).
-- **A8:** The associate is equity-accounted, and Saher is not eligible for the IAS 28 fair value option (IFRS 18 para C7).
+- **A8:** The associate is equity-accounted. Saher is not a venture capital organisation, mutual fund or similar entity, so the IAS 28 fair value option is not available (IAS 28 para 18; IFRS 18 para C7).
 - **A9:** There were no IAS 36 impairments in FY2026.
 - **A10:** FY2026 figures stand in for the FY2027 comparative.
 - **A11:** MPM tax effects use the 29.8% effective rate (450 ÷ 1,510), an illustrative simplification: 8.9 on the vehicle gain, 41.7 on interest income and 11.9 on dividend income (IFRS 18 para B141(b)).
@@ -406,23 +479,28 @@ The covenant still passes, but headroom falls by 180 (36%). Treasury should agre
 
 - IASB (2024) *IFRS 18 Presentation and Disclosure in Financial Statements*, issued April 2024. The edition used to verify every IFRS 18 citation is the IASB's April 2024 PDF supplied by the reader. Its Appendix D holds the IAS 7 amendments. Available from the IFRS Foundation's issued-standards pages (free registration may be needed).
 - IASB (2026) *IAS 7 Statement of Cash Flows*, 2026 edition, as amended by IFRS 18. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html
-- IASB (2026) *Presentation of Tax Charges that Substitute for Income Taxes*, Exposure Draft ED/2026/2, December 2026, p. 4. https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf
+- IASB (2026a) *Presentation of Tax Charges that Substitute for Income Taxes*, Exposure Draft ED/2026/2, December 2026, pp. 4, 11. https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf
 - ESMA (2026) *Reshaping performance: Implementation of IFRS 18 Presentation and Disclosure in Financial Statements*, public statement ESMA32-193237008-9180, 17 February 2026, p. 8. https://www.esma.europa.eu/sites/default/files/2026-02/ESMA32-193237008-9180_Public_Statement_IFRS_18.pdf
+- IASB (2026) *IAS 8 Basis of Preparation of Financial Statements*, 2026 issued edition, paras 28(f), 30–31. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html
+- IASB (2026) *IAS 28 Investments in Associates and Joint Ventures*, 2026 issued edition, para 18. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias28.html
+- IASB (2026) *IAS 34 Interim Financial Reporting*, 2026 issued edition, paras 10, 16A(m). https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html
+- IASB (2026b) *Presentation of Taxes or Other Charges that Are Not Tax Expense or Tax Income Applying IAS 12 Income Taxes (IFRS 18): background, effects analysis and questions for the IASB*, staff paper AP12, June 2026, pp. 1, 3. https://www.ifrs.org/content/dam/ifrs/meetings/2026/june/iasb/ap12-background-effects-analysis-questions-for-iasb.pdf
 - ICAP (2025) *Annual Report 2025: Reports of the Boards*, pp. 162–163. https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf
 - SECP (2025) *S.R.O. 2444(I)/2025*, 12 December 2025, one-page PDF. https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
 - ICAP (undated) *Agentic AI for Business, Graded Assignment 1: IFRS 18 Transition*, pp. 5–8. Course material supplied by the reader; no public URL.
-- Saher Distributors Limited (2026) *IFRS 18 and Saher Distributors Limited: what changes and what we should do*, paper/ifrs18-paper.md, 16 December 2026 (companion paper, Round 6).
+- Saher Distributors Limited (2026) *IFRS 18 and Saher Distributors Limited: what changes and what we should do*, paper/ifrs18-paper.md, dated 15 December 2026, revised 16 December 2026 (companion paper, Round 6).
 
 ## Could not verify
 
 **A. Verified only partly or through cross-references**
 1. Every IFRS 18 citation was checked against the April 2024 IFRS 18 PDF. IAS 7 was checked only against that PDF's Appendix D amendments. Later IFRS 18 amendments were not checked.
-2. IAS 8 para 28(f), IAS 28 para 18 and IAS 34 paras 10 and 16A are known only through IFRS 18 paras C2, C4, C5 and C7. IAS 12's scope was not opened (A5).
-3. Read only as web extracts: the ICAP report (pp. 162–163), the ESMA statement (p. 8) and the IASB Exposure Draft (p. 4).
+2. IAS 8 paras 28(f) and 30–31, IAS 28 para 18 and IAS 34 paras 10 and 16A(m) were opened only as web extracts of the 2026 web editions. The IAS 34 page does not state its edition. IAS 12's scope was not opened (A5).
+3. Read only as web extracts: the ICAP report (pp. 162–163), the ESMA statement (p. 8), the IASB Exposure Draft (pp. 4, 11) and the IASB staff paper (pp. 1, 3). The staff paper's page 1 number is inferred from the next page's header. No Pakistani legal or ICAP guidance on WPPF/WWF was found (A5).
 4. The Gazette copy of the S.R.O. was not found, and the S.R.O. does not mention early application.
+5. The quarter-end dates in Part 6 (30 September, 31 December, 31 March) are derived from Saher's 30 June year end and its quarterly reporting. They were not supplied as dates.
 
 **B. Steps that depend on facts not supplied**
-5. The covenant basis depends on the loan agreement (A12). The WPPF/WWF category depends on their IAS 12 status (A5). The MPM tax effects depend on actual rates (A11). The para 83 split depends on the ledger tags (Step 4.1). The full cash flow statement needs working-capital and tax figures (Step 5.4). The quarterly restatements need FY2027 quarterly figures (Part 6).
+6. The covenant basis depends on the loan agreement (A12). The WPPF/WWF category depends on their IAS 12 status (A5). The MPM tax effects depend on actual rates (A11). The para 83 split depends on the ledger tags (Step 4.1). The full cash flow statement needs working-capital and tax figures (Step 5.4). The quarterly restatements need FY2027 quarterly figures (Part 6).
 
 **C. Assumptions to confirm before these figures become Saher's actual position**
-6. A4, A5, A8, A12, A13, and the FY2027 figures that will replace the FY2026 illustration (A10).
+7. A4, A5, A8, A12, A13, and the FY2027 figures that will replace the FY2026 illustration (A10).

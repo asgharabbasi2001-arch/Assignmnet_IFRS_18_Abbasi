@@ -216,7 +216,7 @@ There is no non-controlling interest effect (A13). The tax effect uses the same 
 | Add: tax effect of the gain (30 × 29.8%) | 8.9 |
 | **Adjusted profit after tax** | **1,038.9** |
 
-**Quarterly reports:** the MPM note is needed from the quarter ending 30 September 2027 (IFRS 18 para 5).
+**Quarterly reports:** from the quarter ending 30 September 2027, each interim report needs an MPM note (IFRS 18 para 5; IAS 34 para 16A(m)). It covers measures used in that quarter's communications, year to date (IFRS 18 paras B120–B121).
 
 ### 6.3 Cash flow statement
 
@@ -257,7 +257,7 @@ Owners and dates are illustrative suggestions for the CFO to confirm.
 - **A2:** Scrap sales arise from Saher's normal distribution operations, not from an investment. They are therefore operating income.
 - **A3:** The vehicles sold were used in operations (IFRS 18 para B48).
 - **A4:** The deposits and treasury bills are either cash equivalents or investments that earn a return independently. Both are investing (IFRS 18 para 53(b)–(c)), so their maturity does not change the category of the income.
-- **A5:** Workers' Profit Participation Fund and Workers' Welfare Fund (WPPF/WWF) charges are classified as operating. Only tax expense recognised under IAS 12 goes in the income taxes category (IFRS 18 para 67). The IFRS Interpretations Committee concluded other charges cannot go there and would generally be operating (IASB, 2026, p. 4). The IASB's December 2026 proposal for substitute taxes excludes operations subject to income tax, as Saher's are (IASB, 2026, p. 11). Whether either charge is an IAS 12 income tax was not researched; the tax adviser should confirm. Sensitivity: if all 70 were IAS 12 income taxes, operating profit would be 1,735 and OPDAI 2,035.
+- **A5:** Workers' Profit Participation Fund and Workers' Welfare Fund (WPPF/WWF) charges are operating, pending the tax adviser's written conclusion. Only IAS 12 tax expense goes in the income taxes category (IFRS 18 para 67). The IFRS Interpretations Committee concluded in March 2026 that other charges cannot go there, but the IASB deferred that decision (IASB, 2026b, pp. 1, 3). Its December 2026 proposals, not yet final, exclude operations subject to income tax, as Saher's are (IASB, 2026a, pp. 4, 11). If all 70 were IAS 12 income taxes, operating profit would be 1,735 and OPDAI 2,035.
 - **A6:** The foreign supplier payable is a trade payable for goods, with no interest charged. The exchange loss therefore relates to the purchase and is operating (IFRS 18 paras B65, B67).
 - **A7:** The running finance and the term loan only raise finance (IFRS 18 para B51).
 - **A8:** The associate is equity-accounted, and Saher is not eligible for the IAS 28 fair value option (IFRS 18 para C7).
@@ -298,7 +298,9 @@ Owners and dates are illustrative suggestions for the CFO to confirm.
 - IASB (2026) *IAS 7 Statement of Cash Flows*, 2026 edition, as amended by IFRS 18. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html
 - IFRS Foundation (2024) *Project Summary: IFRS 18*, April 2024. https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf
 - ESMA (2026) *Reshaping performance: Implementation of IFRS 18 Presentation and Disclosure in Financial Statements*, public statement ESMA32-193237008-9180, 17 February 2026, p. 8. https://www.esma.europa.eu/sites/default/files/2026-02/ESMA32-193237008-9180_Public_Statement_IFRS_18.pdf
-- IASB (2026) *Presentation of Tax Charges that Substitute for Income Taxes*, Exposure Draft ED/2026/2, December 2026, pp. 4, 11. https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf
+- IASB (2026a) *Presentation of Tax Charges that Substitute for Income Taxes*, Exposure Draft ED/2026/2, December 2026, pp. 4, 11. https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf
+- IASB (2026b) *Presentation of Taxes or Other Charges that Are Not Tax Expense or Tax Income Applying IAS 12 (IFRS 18)*, staff paper AP12, June 2026, pp. 1, 3. https://www.ifrs.org/content/dam/ifrs/meetings/2026/june/iasb/ap12-background-effects-analysis-questions-for-iasb.pdf
+- IASB (2026) *IAS 34 Interim Financial Reporting*, 2026 issued edition, para 16A(m). https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html
 - ICAP (2025) *Annual Report 2025: Reports of the Boards*, pp. 162–163. https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf
 - SECP (2025) *S.R.O. 2444(I)/2025*, 12 December 2025, one-page PDF. https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
 - ICAP (undated) *Agentic AI for Business, Graded Assignment 1: IFRS 18 Transition*, pp. 6–7. Course material supplied by the reader; no public URL.
@@ -307,8 +309,8 @@ Owners and dates are illustrative suggestions for the CFO to confirm.
 
 **A. Verified only partly or through cross-references**
 1. Every IFRS 18 citation was checked word for word against the April 2024 IFRS 18 PDF; IAS 7 only against that PDF's Appendix D amendments. Later IFRS 18 amendments were not checked.
-2. IAS 8 para 28(f) and IAS 28 para 18 are known only through IFRS 18 paras C2 and C7. IAS 12's scope was not opened (A5).
-3. Read only as web extracts: the Project Summary (pp. 2, 5), ICAP report (pp. 162–163), IASB press release (cited by "note 1", as it has no paragraph numbers), ESMA statement (p. 8) and IASB Exposure Draft (pp. 4, 11).
+2. IAS 8 para 28(f), IAS 28 para 18 and IAS 34 para 16A(m) were opened only as web extracts of the 2026 editions. IAS 12's scope was not opened (A5).
+3. Read only as web extracts: the Project Summary (pp. 2, 5), ICAP report (pp. 162–163), IASB press release (cited by "note 1", as it has no paragraph numbers), ESMA statement (p. 8), IASB Exposure Draft (pp. 4, 11) and IASB staff paper (pp. 1, 3).
 4. The Gazette copy of the S.R.O. was not found, and no SECP statement on early application exists in the S.R.O.
 
 **B. Conclusions depending on facts not supplied**
