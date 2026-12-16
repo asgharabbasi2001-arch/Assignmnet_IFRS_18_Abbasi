@@ -3,7 +3,7 @@
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Date:** 15 December 2026
 **Subject:** Moving from IAS 1 to IFRS 18 *Presentation and Disclosure in Financial Statements*  
-**Status:** First draft, for review
+**Status:** Final
 
 ## 1. Summary
 

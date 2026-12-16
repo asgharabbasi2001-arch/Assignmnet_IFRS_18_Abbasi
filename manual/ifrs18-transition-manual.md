@@ -2,7 +2,7 @@
 
 **For:** Saher's finance team (financial controller, financial reporting, treasury, tax, investor relations)
 **Date:** 16 December 2026
-**Status:** First draft, for review
+**Status:** Final
 **Companion document:** *IFRS 18 and Saher Distributors Limited* (paper/ifrs18-paper.md). This manual uses the same figures, terms and assumptions (A1–A13).
 
 ## How to use this manual
